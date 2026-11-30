@@ -254,7 +254,7 @@ services:
 
   k6:
     profiles: [load]
-    image: grafana/k6:2.3.0
+    image: grafana/k6:2.4.0
     network_mode: service:nginx
     volumes:
       - ./load:/scripts:ro
